@@ -1,0 +1,14 @@
+/env/
+/data/
+/cache/
+/outputs/
+/runs/
+/samples/
+/wandb/
+__pycache__/
+*.pyc
+*.pt
+*.safetensors
+*.tmp
+.DS_Store
+desktop.ini
